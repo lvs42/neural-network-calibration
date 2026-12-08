@@ -120,7 +120,7 @@ jupyter notebook notebooks/
 
 ### Licencia
 
-PENDIENTE.
+Código bajo licencia [MIT](LICENSE). Las plantillas de partida proporcionadas por el profesorado de la asignatura pertenecen a sus autores.
 
 ---
 
@@ -240,4 +240,4 @@ jupyter notebook notebooks/
 
 ### License
 
-PENDING.
+Code released under the [MIT License](LICENSE). The starter templates provided by the course instructors belong to their authors.
